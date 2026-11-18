@@ -1,7 +1,7 @@
 ---
 title: "Sandbox"
 layout: splash
-permalink: /sandbox/
+permalink: /sandbox-old/
 header:
     image: http://keithbuhler.com/images/nasmith-banner.jpeg
 intro: 

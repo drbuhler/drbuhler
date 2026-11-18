@@ -3,7 +3,7 @@ title: Disambiguation
 layout: single
 permalink: /disambiguation/
 header: 
-      image: http://www.keithbuhler.com/images/josiah-grass.jpg
+      image: http://www.drbuhler.com/images/josiah-grass.jpg
 description: "This site is about Dionysius (formerly Keith) Buhler, the philosopher and classical educator."
 --- 
 
