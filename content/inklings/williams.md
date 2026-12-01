@@ -11,7 +11,7 @@ description: "The vision of the Inklings.info is to be the one-stop hub for free
 
 The vision of the Inklings.info is to be the one-stop hub for free writings by the Inklings and free information about the Inklings.
 
-Our mission is to gather exhaustive information about each major Inkling (Lewis, Tolkein, Williams, and Barfield) and link to their major works.
+Our mission is to gather exhaustive information about each major Inkling (Lewis, Tolkien, Williams, and Barfield) and link to their major works.
 
 Our specific goals are:
 
@@ -46,7 +46,7 @@ The major Inklings are:
 ### COMPLETE WORKS LISTS
 
 1. [The Complete Works of C. S. Lewis](https://docs.google.com/spreadsheets/d/1ePf79HMM1LbP8dOHWV2_kUAmw8ZhqOah2VXo4CtQJ5U/edit?usp=sharing)
-2. [The Complete Works of J.R.R. Tolkein](http://keithbuhler.github.io/pending)
+2. [The Complete Works of J.R.R. Tolkien](http://keithbuhler.github.io/pending)
 3. [The Complete Works of Charles Williams (paper books)](http://www.charleswilliamssociety.org.uk/category/books/)
 4. [The Complete works of Owen Barfield](http://davidlavery.net/barfield/)
 
@@ -80,14 +80,14 @@ _They seem to me, both for the soaring and gorgeous novelty of their technique a
 ### DOWNLOADABLE ESSAYS
 
 - [Lewis]
-- [Tolkein]
+- [Tolkien]
 - [Williams]
 - [Barfield]
 
 ### BOOKS FOR PURCHASE
 
 1. Lewis
-2. Tolkein
+2. Tolkien
 3. Williams
 4. Barfield
     - [Barfield, History of English Words](http://amzn.to/1Pqhoc6);
@@ -99,8 +99,8 @@ _They seem to me, both for the soaring and gorgeous novelty of their technique a
     - [The Lion’s World: A Journey Into the Heart of Narnia](http://amzn.to/1PqmYLw), by Rowan Williams. Former Archbishop of Canterbury offers fascinating insight into The Chronicles of Narnia, the popular series of novels by one of the most influential Christian authors of the modern era, C. S. Lewis.
     - [A Life Observed](http://amzn.to/1nCFmpc), by Devin Brown
 
-2. Tolkein
-    - [J.R.R. Tolkein, Author of the Century](http://amzn.to/1OQTAcI)
+2. Tolkien
+    - [J.R.R. Tolkien, Author of the Century](http://amzn.to/1OQTAcI)
 
 3. Williams
     - [Charles Williams: The Third Inkling](http://amzn.to/1Xi602S), by Grevel Lindop
@@ -124,8 +124,8 @@ _They seem to me, both for the soaring and gorgeous novelty of their technique a
     - [CS Lewis Foundation](http://www.cslewis.org/)
     - [CS Lewis Society](https://sites.google.com/site/lewisinoxford/aboutthesociety)
 
-2. Tolkein
-    - [Mythpoeic Society](http://www.mythsoc.org/)
+2. Tolkien
+    - [Mythopoeic Society](http://www.mythsoc.org/)
 
 3. Williams
     - [Charles Williams Society](http://www.charleswilliamssociety.org.uk/)
@@ -171,8 +171,8 @@ _They seem to me, both for the soaring and gorgeous novelty of their technique a
 
 1. Warren Lewis (Lewis’ brother)
 2. Hugo Dyson
-3. Doug Greshem (Lewis son)
-4. Christopher Tolkien (Tolkein’s son)
+3. Doug Gresham (Lewis son)
+4. Christopher Tolkien (Tolkien’s son)
 5. Roger Lancelyn Green
 6. Adam Fox
 7. Robert Havard

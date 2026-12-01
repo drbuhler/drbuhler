@@ -30,7 +30,7 @@ We will pick a date wherein you will read ahead and help start the discussion. I
     1. A “supernatural thriller” novel about a small town putting on a play, while each character in real life is willfully moving toward heaven or hell. 
 2. C. S. Lewis, Great Divorce 
     1. A fantasy novel about a man who goes to the afterlife, learns about virtue and vice, and witnesses his fellow men willfully choosing heaven or hell.  
-3. [Fyodor Dosteyevsky, Notes from the Underground](http://www.gutenberg.org/files/600/600-h/600-h.htm) 
+3. [Fyodor Dostoevsky, Notes from the Underground](http://www.gutenberg.org/files/600/600-h/600-h.htm) 
     1. An existentialist confessional novel from the rambling memoirs of a bitter, isolated, unnamed narrator who is a retired civil servant living in St. Petersburg. 
 4. [Jean Paul Sartre, No Exit](https://archive.org/stream/NoExit/NoExit_djvu.txt) 
     1. An existentialist stageplay about three people stuck with each other for ever.  

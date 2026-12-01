@@ -32,7 +32,7 @@ Likewise, consider a graduate student who can't stop revising the dissertation. 
 
 *Money.* Suppose you're chasing money. Warren Buffett got money (or at least value: equity in valuable companies). He is in his nineties now, and he has pledged to give nearly all of it away. A lifetime of piling it up, and none of it stays with him. The wealth that some of us pursue (for freedom) ends up becoming the next type of slavery.
 
-*Health.* Many powerlifters, marathon runners, nutrition nuts have ruined their health through overdoing a good thing. Your knees can only take so many reps. An olympic athlete knows how to rest. Power lifting (which produces impressive muscles) is also hard on the joints and the longer you do it, the more likely you are to find that hard limit. Connor McGregor tried to re-enter the octogan and tore his ACL.
+*Health.* Many powerlifters, marathon runners, nutrition nuts have ruined their health through overdoing a good thing. Your knees can only take so many reps. An olympic athlete knows how to rest. Power lifting (which produces impressive muscles) is also hard on the joints and the longer you do it, the more likely you are to find that hard limit. Conor McGregor tried to re-enter the octagon and tore his ACL.
 
 *Success in general.* Robin Williams found success, fame, money, as much as anyone alive. Yet his final years were marked by deep struggle, and his life ended, like Wallace, in self-harm. He got what he was chasing, and it did not save him.
 

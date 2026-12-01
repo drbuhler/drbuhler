@@ -20,7 +20,7 @@ Here's [some recommendations:](/philosophy-6-next) These are good, accessible ye
 * [Marcus Aurelius, *Meditations*](http://classics.mit.edu/Antoninus/meditations.1.one.html)
 * [Boethius, Consolation of Philosophy](https://www.gutenberg.org/files/14328/14328-h/14328-h.htm)
 * [Pascal, *Pensees*](http://www.ccel.org/ccel/pascal/pensees.ii.html)
-* [Dosteyevsky, *Brothers Karamasov*](http://www.gutenberg.org/files/28054/28054-h/28054-h.html)
+* [Dostoevsky, *Brothers Karamazov*](http://www.gutenberg.org/files/28054/28054-h/28054-h.html)
 * [Thomas Nagel, *What Does it All Mean*?](http://sjmse-library.sch.ng/E-Books%20Phil/WHAT%20DOES%20IT%20ALL%20MEAN_.pdf)
 * [JP Moreland, *The God Question*](https://books.google.com/books?id=o7dGOrvdojUC&pg=PA4&lpg=PA4&dq=the+god+question+moreland&source=bl&ots=wraAQEf13U&sig=U3Ci1yLS92sc7YoM1gCWIgNVKTA&hl=en&sa=X&ved=0ahUKEwj-k_X1jP_JAhVGy2MKHU6bBiMQ6AEISzAG#v=onepage&q=the%20god%20question%20moreland&f=false)
 

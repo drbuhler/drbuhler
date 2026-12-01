@@ -22,7 +22,7 @@ In his novel *The Idiot*, Dostoevsky's innocent Prince Mushkin explains how much
 <!--more-->
 
 
-![Dosteyevsky's wife and children](https://www.awesomestories.com/images/user/78c803987e.jpg)
+![Dostoevsky's wife and children](https://www.awesomestories.com/images/user/78c803987e.jpg)
 
 
 What Dostoevsky seems to be saying is that adults who understand children are just as misunderstood as children. 

@@ -78,7 +78,7 @@ description: "Lecture slides by Dr. Dionysius Buhler: Feminist Ethics Slideshow.
 
 </section><section data-markdown>
 
-- History: Wollestencraft, 1970's, Gilligan (443)
+- History: Wollstonecraft, 1970's, Gilligan (443)
 - Feminist Criticisms of Western Ethics (446)
 - Common Misconstruals (448)
 - Current Concerns (453)
