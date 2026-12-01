@@ -18,7 +18,7 @@ There are plenty of reasons to read Tolstoy's masterpiece (or "masterwar" -- get
 
 1. It is, by all accounts, one of the [greatest books ever written.](http://thegreatestbooks.org/) so it is very likely to reward your time.
 2. It is a favorite novel of English Lit professors. That basically means that for people who professionally read and write, this is the best books ever written. 
-3. It is the brightest light of Russian literature. [Or is Brothers Karamasov the brightest?](http://www.themillions.com/2012/04/tolstoy-or-dostoevsky-8-experts-on-whos-greater.html)
+3. It is the brightest light of Russian literature. [Or is Brothers Karamazov the brightest?](http://www.themillions.com/2012/04/tolstoy-or-dostoevsky-8-experts-on-whos-greater.html)
 4. It is a historically fairly accurate portrait of the Napoleonic Wars, so if you're interested in history or Napoleon then you will have a banquet of information and arguments to think about.
 5. It is also just delightful in terms of style and plot and characterization and theme. There are some really vivid rich passages ---  Andrew lying on the battlefield at Napolean's feet contemplating the sky; Pierre's revelation of the meaning of life in conversation with Platon in a French prison camp; Natasha's attempted elopement.  
 6. Lots of people refer to this book. You can join the small elite actually get those references and enjoy the unique communion of those who have been wounded and enraptured by it. 

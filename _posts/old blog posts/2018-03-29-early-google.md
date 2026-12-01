@@ -1,7 +1,7 @@
 ---
 published: false
 layout: post
-title: Dosteyevsky Predicts the Internet
+title: Dostoevsky Predicts the Internet
 categories: [Culture]
 tags: [culture, Google]
 permalink: /culture/early-google/

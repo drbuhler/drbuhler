@@ -41,7 +41,7 @@ If you're a Christian and curious to learn (academically) about Orthodoxy, from 
 
 If you are spiritual but agnostic about religion, start with this documentary, [*Becoming Truly Human*](http://www.becomingtrulyhuman.com/film). 
 
-If you are an atheist, start with Seraphim Rose, [*God's Revelation to the Human Heart*](http://amzn.to/2hY1ICz) or Dosteyevsky's [*Brothers Karamasov*](http://amzn.to/2i8M7Rq). 
+If you are an atheist, start with Seraphim Rose, [*God's Revelation to the Human Heart*](http://amzn.to/2hY1ICz) or Dostoevsky's [*Brothers Karamazov*](http://amzn.to/2i8M7Rq). 
 
 If you are a Christian of some sort but you're curious about learning seriously about Orthodoxy, go find a church near you and attend Saturday night or Sunday morning. 
 
