@@ -13,6 +13,11 @@ description: "Lecture slides by Dr. Dionysius Buhler: Slideshows Index."
 {% include toc %}
 
 
+## Intro to Logic, St. Athanasius College (2025)
+
+* [Intro to Logic](/slideshows/logic2025)
+* [Intro to Logic (notes)](/slideshows/logic2025-notes)
+
 ## Business Ethics, UK (2017)
 
 * [Week 1 Syllabus](/slideshows/business1syllabus)
