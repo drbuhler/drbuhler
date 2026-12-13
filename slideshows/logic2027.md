@@ -2,7 +2,7 @@
 title: Logic
 layout: slide
 theme: league
-permalink: /slideshows/logic207/
+permalink: /slideshows/logic2027/
 description: "Lecture slides by Dr. Dionysius Buhler: Logic."
 ---
 
