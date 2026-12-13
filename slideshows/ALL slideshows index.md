@@ -99,4 +99,5 @@ description: "Lecture slides by Dr. Dionysius Buhler: Slideshows Index."
 ## CS Lewis, Asbury (2016)
 
 * [Week 1: Philosophy of CS Lewis](/slideshows/single-cslewis)
+* [Complete Works of C.S. Lewis](https://buhler.notion.site/Complete-Works-of-CS-Lewis-5019be82b24447f788d15c0e4c60b652)
 
