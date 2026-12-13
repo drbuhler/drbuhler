@@ -96,5 +96,7 @@ description: "Lecture slides by Dr. Dionysius Buhler: Slideshows Index."
 * [Week 15 Kubrick](https://docs.google.com/presentation/d/1hIzk8dfLircKW-9Yemd37OK4inNW3D-4-uov-Tj_qAQ/)
 * [Week 16 Malick](https://docs.google.com/presentation/d/1nP-FNHKbIAWb59OAdWaH4TQmRVMoJs_yy3cqAJEgCZ0/)
 
-## [CS Lewis, Asbury (2016)](/slideshows/single-cslewis)
+## CS Lewis, Asbury (2016)
+
+* [Week 1: Philosophy of CS Lewis](/slideshows/single-cslewis)
 
