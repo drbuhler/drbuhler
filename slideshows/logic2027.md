@@ -579,12 +579,15 @@ A cronym
 
 </section><section data-markdown>
 
-Check out the definitions on 131... 
+Some sample definitions: 
 
 * Life is the most vivid of all dreams
 * Philosophy is unintelligible answers to insoluble problems
 * Justice is health of soul
-* "Chestertonisms"
+* "Chestertonisms" : 
+	- "Education is the soul of a society transmitted from generation to another."
+	- "The object of opening the mind, as of opening the mouth, is to shut it again on something solid." 
+	- "The Christian ideal has not been tried and found wanting; it has been found difficult and left untried."
 
 </section><section data-markdown>
 
@@ -640,14 +643,6 @@ Check out the definitions on 131...
 
 * Comprehension (generalizations) can be true even with exceptions! (more on this later) 
 
-</section><section data-markdown>
-
-
-
-
-
-
-
 
 </section><section data-markdown>
 
@@ -688,7 +683,6 @@ Let's pick out a few of these...
 
 ### Concrete & Abstract
 
-
 * Concrete means specific (red, spirit)
 * Abstract means 'taken out' (redness, spirituality)
 
@@ -707,45 +701,13 @@ Let's pick out a few of these...
 **Relative** 
 * Father (father of)
 * Son (son of)
-* Winner (winner of contest)
+* Winner (winner of contest, winner with respect to some metric)
 
 
 **Absolute** 
 * Man
 * Moral
 * Triangle 
-
-
-
-</section><section data-markdown>
-
-(If there's time) 
-
-### Categories
-
-* Natural and conventional
-* Ten categories
-
-
-
-</section><section data-markdown>
-
-### Tree of Porphery (60) 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 </section><section data-markdown>
@@ -761,8 +723,6 @@ Let's pick out a few of these...
 - Good judgments = *true*
 
 
-
-
 </section><section data-markdown>
 
 ## **Subject and predicate**
@@ -773,18 +733,6 @@ Let's pick out a few of these...
 * We are "predicating" an action or adjective "of" the subject
 * Order matters: 2+2=4 is the same as 4=2+2, but "god is Love" is not the same as "love is god"!
 *  S is P. Subject is predicate. S is my sermon subject, P is my sermon. S is my title, P is my essay. 
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -957,10 +905,7 @@ Ooops! You got [Platypused!](https://assets.wwf.org.au/image/upload/c_fill,g_aut
 </section><section data-markdown>
 
 
-
-
-## Exercises (157) - on propositions
-
+## Exercises - on propositions
 
 * Let's categorize some propositions!
 
@@ -972,28 +917,11 @@ Ooops! You got [Platypused!](https://assets.wwf.org.au/image/upload/c_fill,g_aut
 
 </section><section data-markdown>
 
-### Exercises (53) - on terms
+### Exercises - on terms
 
 1. The end of a thing is its purpose and perfection, and death is the end of life; therefore death is life's purpose and perfection.
 2. Condemned prisoner to judge: "But I don't *feel* guilty.*
 3. Antigravity should be easy. We disobey all kinds of laws, we should be able to disobey the law of gravity.
-
-
-
-
-
-
-
-
-</section><section data-markdown>
-
-## **Distribution** (163) If we have time
-
-* Distribution refers to the term, whether it refers to all members of the class (distributed)
-* Or only some members of the class (undistributed)
-* Analogy of distributing pamphlets
-
-
 
 
 
@@ -1010,14 +938,8 @@ Ooops! You got [Platypused!](https://assets.wwf.org.au/image/upload/c_fill,g_aut
 * It is what it is
 * A bird is a bird
 * I am what I am
-* Only the fittest survive
-* You will pass if you work hard enough
-
-
-
-
-
-
+* Only the fittest survive (the surviviest survive; the fittest are fit)
+* You will pass if you work hard enough (working hard enough to pass = working hard enough to pass)
 
 
 
@@ -1027,15 +949,8 @@ Ooops! You got [Platypused!](https://assets.wwf.org.au/image/upload/c_fill,g_aut
 
 </section><section data-markdown>
 
-* Take a breath... 
 
-
-
-
-</section><section data-markdown>
-
-
-# Lecture 2 - Review
+## Lecture 2 - Review
 
 
 * Conception is first act of mind; simply aprehending the essence of a thing
@@ -1537,12 +1452,14 @@ Exercises 205
 
 
 
-# Lecture 4 - Informal Fallacies  
+## Lecture 4 - Informal Fallacies  
 
 
 ---
 
-* Induction, abduction
+* Inductive reasoning
+* Generalization
+* Abductive reasoning (hypothesis)
 * Fallacies
 
 
@@ -1561,7 +1478,7 @@ Exercises 205
 * 'shows'
 * 'demonstrates'
 
-... And where the magic *fails*!
+... And inference is also where the magic *fails*!
 
 </section><section data-markdown>
 
@@ -1649,7 +1566,7 @@ LA has a violent crime rate of about 2% (i.e., maybe once a week)... 6 days of p
 
 ### Informal fallacies (68-108) 
 
-* Errors in reasoning not due to form
+* Errors in reasoning *not due to errors in form*
 * Main sources: irrelevance, weak induction, presumption, ambiguity
 
 
@@ -1688,7 +1605,9 @@ LA has a violent crime rate of about 2% (i.e., maybe once a week)... 6 days of p
 
 </section><section data-markdown>
 
-### 23 of the 49 Fallacies
+### 23 of the 49 (or more!) Fallacies
+
+(Many have both Latin and English names)
 
 ~~~
 1. Equivocation
@@ -1716,7 +1635,7 @@ LA has a violent crime rate of about 2% (i.e., maybe once a week)... 6 days of p
 17. False Dilemma
 18. Loaded Question
 19. Hedging
-20. No True Scotsman
+20. "No True Scotsman"
 21. Nothing Buttery
 22. Confusing Accident / Essence
 23. Confusing Quality / Quantity
