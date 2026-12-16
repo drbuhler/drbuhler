@@ -2,6 +2,23 @@
 {% if page.tags %}<meta name="keywords" content="{{ page.tags | join: ', ' }}">{% endif %}
 <!-- Title, description, canonical, Open Graph, Twitter card, JSON-LD -->
 {% seo %}
+<!-- Person schema: alternate names so searches for Keith Buhler still find the site -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Dionysius Buhler",
+  "alternateName": ["Keith Buhler", "Keith Edward Buhler", "Dionysius Keith Buhler"],
+  "url": "https://drbuhler.com/",
+  "sameAs": [
+    "https://www.linkedin.com/in/dionysiusbuhler/",
+    "https://www.youtube.com/channel/UCDxfeT2v6-kFM12T7zD-K9Q",
+    "https://github.com/drbuhler",
+    "https://www.facebook.com/drbuhler",
+    "https://twitter.com/dionysiusbuhler"
+  ]
+}
+</script>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/icons/favicon-32x32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/icons/favicon-16x16.png" type="image/png" sizes="16x16">
