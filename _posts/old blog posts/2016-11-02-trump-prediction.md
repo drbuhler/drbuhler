@@ -9,8 +9,6 @@ comments: false
 imported_from: keithbuhler.com
 ---
 
-![header](https://cdn.theatlantic.com/assets/media/img/mt/2016/08/RTSMGYP-1/lead_960.jpg?1471640370)
-
 It's seven days out from the election. So it's time to go on the record with last minute predictions. Who will win the White House?
 
 ### President Hillary Clinton?
